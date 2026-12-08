@@ -1,0 +1,35 @@
+{
+  "format": "wcp-attachment",
+  "formatVersion": 1,
+  "id": "wind-chime-puppet",
+  "name": "纸偶伴奏的风铃布景",
+  "subtitle": "Paper Puppet Accompanied Wind-Chime Set",
+  "version": "1.0.0",
+  "tags": ["附件插槽", "纸偶", "风铃", "幕前操作", "结算", "可编辑试件", "参照复演"],
+  "entry": "index.html#/play/wind-chime-puppet",
+  "playRoute": "#/play/wind-chime-puppet",
+  "editorRoute": "#/editor/wind-chime-puppet",
+  "materialsRoute": "#/materials/wind-chime-puppet",
+  "referenceRoute": "#/reference/wind-chime-puppet",
+  "description": "一排活动风铃悬于横梁，两位纸偶手上的丝带会在挥偶时偶然碰响铃片。导演只批准在一个挂点加羊毛毡软垫：垫对了消去误触，垫在尾声信号位则会闷掉演员入场 cue。包含一场重旋律、一场重动作戏，谱面开场才发；幕前实际挥偶、移动铃片，按观众听清的节拍与演员准时出场结算。",
+  "directorConstraint": {
+    "maxPads": 1,
+    "padMaterialId": "mat-felt",
+    "rule": "全场只能在一个挂点加装软垫；开场发谱后挂点锁定。"
+  },
+  "files": {
+    "stage": "stage.json",
+    "materials": "materials.json",
+    "scores": [
+      "scores/melody.json",
+      "scores/action.json"
+    ],
+    "specimen": "specimens/opening.specimen.json",
+    "reference": "reference/reference-capture.json"
+  },
+  "handoff": {
+    "title": "纸偶伴奏的风铃布景 · 交接包",
+    "contains": ["attachment.json", "stage.json", "materials.json", "scores/", "specimens/"],
+    "note": "交给对方者可在「材料回看」中查阅本布景实际使用的每份材料及其批次来源；另行采集的参照单独封存于 reference/，揭晓后方可复演。"
+  }
+}

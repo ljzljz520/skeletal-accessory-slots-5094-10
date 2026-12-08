@@ -1,0 +1,129 @@
+{
+  "format": "wcp-material-ledger",
+  "version": 1,
+  "attachmentId": "wind-chime-puppet",
+  "title": "纸偶伴奏的风铃布景 · 材料台账",
+  "collectedFor": "交接回看：对方试玩前可核对本布景实际使用的每一份材料、批次与声学参数",
+  "materials": [
+    {
+      "id": "mat-brass",
+      "name": "黄铜铃片",
+      "category": "铃片 · 挂点 p1",
+      "usedAt": "p1（宫音 do 523.25Hz）",
+      "source": "苏州铜器坊 · 2026-11 锻打批次",
+      "batch": "BR-1107",
+      "spec": "片厚 1.2mm，长 120mm，手工修边",
+      "acoustics": { "gain": 1.0, "decay": 2.6, "bright": 0.9, "clarity": 1.0, "partials": [1, 2.01, 2.72, 4.16] },
+      "note": "延音长、亮；最靠左，阿绫开场入场的丝带首先扫到这一片，是全布景主要的偶然碰响热点，同时它本身是甲偶的开场 cue 位。"
+    },
+    {
+      "id": "mat-bronze",
+      "name": "青铜铃片",
+      "category": "铃片 · 挂点 p2",
+      "usedAt": "p2（商音 re 587.33Hz）",
+      "source": "临安铸铜作坊 · 旧藏料重铸",
+      "batch": "BZ-0930",
+      "spec": "片厚 1.5mm，长 124mm",
+      "acoustics": { "gain": 0.95, "decay": 3.1, "bright": 0.7, "clarity": 0.98, "partials": [1, 1.98, 2.61, 3.92] },
+      "note": "音色沉厚、余韵最长；阿绫入场后在左区反复扫奏的商音柱。"
+    },
+    {
+      "id": "mat-bamboo",
+      "name": "竹片铃",
+      "category": "铃片 · 挂点 p3",
+      "usedAt": "p3（角音 mi 659.25Hz）",
+      "source": "安吉毛竹 · 三年生竹龄",
+      "batch": "ZB-0812",
+      "spec": "竹片宽 22mm，长 110mm，炭化处理",
+      "acoustics": { "gain": 0.8, "decay": 0.9, "bright": 0.35, "clarity": 0.9, "partials": [1, 2.4, 3.6] },
+      "note": "短音、柔和，适合重旋律戏的中音柱。"
+    },
+    {
+      "id": "mat-cupronickel",
+      "name": "白铜铃片（徵位）",
+      "category": "铃片 · 挂点 p4",
+      "usedAt": "p4（徵音 sol 783.99Hz）",
+      "source": "云南白铜 · 手工削片",
+      "batch": "CN-1021",
+      "spec": "片厚 1.0mm，长 128mm",
+      "acoustics": { "gain": 1.0, "decay": 2.2, "bright": 0.85, "clarity": 1.02, "partials": [1, 2.02, 2.78, 5.1] },
+      "note": "尾声乙偶小钟的入场信号就挂在这一片上；若唯一软垫垫在此点，强奏清晰度上限约 0.50，低于 cue 采信线 0.55，尾声信号会丢失。"
+    },
+    {
+      "id": "mat-steel",
+      "name": "弹簧钢片",
+      "category": "铃片 · 挂点 p5",
+      "usedAt": "p5（羽音 la 880.0Hz）",
+      "source": "旧钟表发条钢 · 回收再锻",
+      "batch": "ST-0715",
+      "spec": "片厚 0.8mm，长 116mm，淬火",
+      "acoustics": { "gain": 1.05, "decay": 1.8, "bright": 1.0, "clarity": 1.05, "partials": [1, 2.76, 5.4, 8.9] },
+      "note": "最高最亮，重动作戏里快速扫弦的高频落点。"
+    },
+    {
+      "id": "mat-felt",
+      "name": "羊毛毡软垫",
+      "category": "软垫 · 全布景唯一配额",
+      "usedAt": "导演指定：只能加装在一个挂点（p1–p5 任选其一）",
+      "source": "内蒙羊毛毡 · 3mm 厚",
+      "batch": "FT-0602",
+      "spec": "50mm × 40mm 包覆式垫片，麻绳绑扎",
+      "acoustics": { "gain": 0.5, "decay": 0.45, "bright": 0.15, "clarity": 1.0 },
+      "note": "垫后碰响清晰度乘 0.5、延音缩短、摆幅阻尼加大：轻擦误触被消去，用力的规定节拍仍勉强可闻，但 cue 级信号可能低于采信阈值。"
+    },
+    {
+      "id": "mat-silk",
+      "name": "真丝缎带",
+      "category": "纸偶手部丝带",
+      "usedAt": "阿绫：茜红 12mm；小钟：藕紫 12mm",
+      "source": "杭州丝绸 · 同缸染色",
+      "batch": "SL-1003",
+      "spec": "长 420mm，一端缝于偶手竹圈",
+      "note": "挥动时带惯性飘摆，是偶然碰响铃片的实际施力物。"
+    },
+    {
+      "id": "mat-paper",
+      "name": "泾县宣纸纸偶身",
+      "category": "纸偶主体",
+      "usedAt": "阿绫、小钟全身双层裱糊",
+      "source": "泾县宣纸 · 双层裱糊",
+      "batch": "PP-0918",
+      "spec": "熟宣，矿物颜料手绘",
+      "note": "纸偶动画编辑器中的可重编图层即按此材料分件。"
+    },
+    {
+      "id": "mat-bamboo-frame",
+      "name": "竹篾偶骨架",
+      "category": "纸偶关节骨架",
+      "usedAt": "肩、肘、腰、腿关节",
+      "source": "安吉竹篾 · 0.8mm",
+      "batch": "BF-0822",
+      "spec": "棉线关节，可摆臂与移步",
+      "note": "结算中纸偶位移与挥臂由这些关节驱动。"
+    },
+    {
+      "id": "mat-hemp",
+      "name": "植物染麻布幕布",
+      "category": "布景幕",
+      "usedAt": "台口大幕与两侧幕腿",
+      "source": "余杭麻布 · 植物染（绛红）",
+      "batch": "HP-0511",
+      "spec": "幅宽 1.8m，做旧处理",
+      "note": "开场时向两侧拉开；结算不依赖幕布。"
+    },
+    {
+      "id": "mat-pine",
+      "name": "烘干松木横梁",
+      "category": "布景承重",
+      "usedAt": "五挂点风铃横梁",
+      "source": "东北松 · 烘干料",
+      "batch": "PN-0408",
+      "spec": "1800mm × 90mm × 60mm",
+      "note": "五个挂点等距 160mm；挂点夹可沿梁小幅移动铃片。"
+    }
+  ],
+  "materialReview": {
+    "howToCheck": "附件插槽 → 纸偶伴奏的风铃布景 → 材料回看；或直接查阅本文件。试玩页结算报告附带本次实际触发的铃片材料。",
+    "handoffExport": "界面「导出材料交接单」会下载含本台账与附件清单的 JSON。"
+  }
+}

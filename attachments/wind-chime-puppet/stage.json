@@ -1,0 +1,19 @@
+{
+  "format": "wcp-stage-layout",
+  "version": 1,
+  "coordinateSystem": { "width": 1000, "height": 640, "groundY": 560, "railY": 112, "pivotY": 120 },
+  "rail": { "x0": 96, "x1": 904, "materialId": "mat-pine" },
+  "thresholds": { "enterLeftX": 118, "enterRightX": 882 },
+  "slots": [
+    { "id": "p1", "label": "挂点一", "x": 170, "note": "宫", "solfege": "do", "freq": 523.25, "materialId": "mat-brass", "role": "最左宫片：甲偶阿绫开场入场 cue，也是丝带偶然碰响的主要热点" },
+    { "id": "p2", "label": "挂点二", "x": 330, "note": "商", "solfege": "re", "freq": 587.33, "materialId": "mat-bronze", "role": "左区旋律柱，阿绫入场后主要扫奏位" },
+    { "id": "p3", "label": "挂点三", "x": 490, "note": "角", "solfege": "mi", "freq": 659.25, "materialId": "mat-bamboo", "role": "中音旋律柱，参照采集选择的唯一软垫位" },
+    { "id": "p4", "label": "挂点四", "x": 650, "note": "徵", "solfege": "sol", "freq": 783.99, "materialId": "mat-cupronickel", "role": "尾声乙偶小钟入场信号位（关键，垫此点会丢尾声）" },
+    { "id": "p5", "label": "挂点五", "x": 810, "note": "羽", "solfege": "la", "freq": 880.0, "materialId": "mat-steel", "role": "右区高频位，小钟入场后扫奏位" }
+  ],
+  "puppets": [
+    { "id": "A", "name": "阿绫", "role": "纸偶演员甲（左场）", "side": "left", "color": "#c8443c", "ribbonColor": "#e85d75", "ribbonMaterialId": "mat-silk", "bodyMaterialId": "mat-paper", "frameMaterialId": "mat-bamboo-frame", "wingX": 34, "markX": 262 },
+    { "id": "B", "name": "小钟", "role": "纸偶演员乙（右场·尾声进场）", "side": "right", "color": "#3f6fb5", "ribbonColor": "#8f7be0", "ribbonMaterialId": "mat-silk", "bodyMaterialId": "mat-paper", "frameMaterialId": "mat-bamboo-frame", "wingX": 966, "markX": 738 }
+  ],
+  "setMaterials": { "curtain": "mat-hemp", "rail": "mat-pine", "pad": "mat-felt" }
+}

@@ -1,0 +1,18 @@
+{
+  "name": "wind-chime-puppet",
+  "version": "1.0.0",
+  "private": true,
+  "description": "纸偶伴奏的风铃布景 —— 附件插槽内置附件：实际挥偶/移铃物理、WebAudio 结算、动画编辑器、可编辑试件与封存参照复演",
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "smoke": "node tools/browser-smoke.js",
+    "smoke:real": "node tools/browser-real-smoke.js",
+    "collect": "node tools/collect-reference.js",
+    "bundle": "node tools/bundle.js",
+    "build": "node tools/collect-reference.js && node tools/bundle.js",
+    "serve": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

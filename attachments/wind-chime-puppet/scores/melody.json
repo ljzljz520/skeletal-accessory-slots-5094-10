@@ -1,0 +1,39 @@
+{
+  "format": "wcp-score",
+  "version": 2,
+  "id": "melody",
+  "attachmentId": "wind-chime-puppet",
+  "title": "铃谱·序",
+  "kind": "melody",
+  "style": "重旋律",
+  "bpm": 90,
+  "startOffset": 1.0,
+  "duration": 15.4,
+  "beatWindow": 0.36,
+  "sealedUntil": "curtain-open",
+  "premise": "以五声音阶十六拍旋律为主线，丝带碰铃即是伴奏。拍子要让观众席逐音听清，错拍、闷音与多余碰响都会计入结算。",
+  "scoreNote": "谱面于开场时发给操偶者：每个圆点是一个应被听清的铃片节拍。开场第 0 拍宫音(p1)是阿绫从左场入场的信号；第 14 拍徵音(p4)是尾声小钟从右场进场的信号——这一片若被软垫闷住，尾声将失去入场提示。",
+  "beats": [
+    { "k": 0, "chime": "p1", "song": "宫", "cue": "A", "hint": "开场入场信号：阿绫丝带扫响最左宫片" },
+    { "k": 1, "chime": "p2", "song": "商" },
+    { "k": 2, "chime": "p3", "song": "角" },
+    { "k": 3, "chime": "p2", "song": "商" },
+    { "k": 4, "chime": "p2", "song": "商", "hint": "左区旋律回环" },
+    { "k": 5, "chime": "p3", "song": "角" },
+    { "k": 6, "chime": "p4", "song": "徵" },
+    { "k": 7, "chime": "p3", "song": "角" },
+    { "k": 8, "chime": "p2", "song": "商" },
+    { "k": 9, "chime": "p1", "song": "宫" },
+    { "k": 10, "chime": "p2", "song": "商" },
+    { "k": 11, "chime": "p3", "song": "角" },
+    { "k": 12, "chime": "p4", "song": "徵" },
+    { "k": 13, "chime": "p5", "song": "羽" },
+    { "k": 14, "chime": "p4", "song": "徵", "cue": "B", "hint": "尾声小钟入场信号，不可被软垫闷掉" },
+    { "k": 15, "chime": "p5", "song": "羽", "hint": "收束" }
+  ],
+  "entrances": [
+    { "actor": "A", "name": "阿绫", "side": "left", "scheduledBeat": 0, "cue": { "chime": "p1", "beat": 0 }, "afterCueWalkSec": 0.95 },
+    { "actor": "B", "name": "小钟", "side": "right", "scheduledBeat": 14, "cue": { "chime": "p4", "beat": 14 }, "afterCueWalkSec": 0.95 }
+  ],
+  "settlementFocus": ["观众能听清的旋律节拍数与质量", "两位演员是否按 cue 准时过场", "丝带偶然碰响造成的误触与误 cue"]
+}
